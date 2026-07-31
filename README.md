@@ -28,7 +28,7 @@ Al democratizar el acceso a estas automatizaciones, BIM-AutoDocs ha reducido en 
 
 
 
-\## 🛠️ Instalación y Uso
+\## 🛠️ Instalación y Uso 
 
-(Próximamente...)
+(Próximamente publicaremos la guía de instalación y uso)
 
