@@ -1,0 +1,17 @@
+# Archivos de Revit
+*.rvt
+*.rfa
+*.rte
+*.0001.rvt
+
+# Archivos temporales de LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Entornos virtuales y Python
+__pycache__/
+*.pyc
+.env
